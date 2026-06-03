@@ -39,9 +39,8 @@ export default function MarkdownRenderer({
           ul: ({ children }) => <ul className="list-disc pl-3 mb-1 text-xs">{children}</ul>,
           ol: ({ children }) => <ol className="list-decimal pl-3 mb-1 text-xs">{children}</ol>,
           li: ({ children }) => <li className="mb-0.5">{children}</li>,
-          code: (props: any) => {
-            const { inline, children } = props
-            return inline ? (
+          code: ({ inline, children }) =>
+            inline ? (
               <code className="bg-opacity-50 px-1 py-0.5 rounded text-xs font-mono break-all">
                 {children}
               </code>
@@ -49,8 +48,7 @@ export default function MarkdownRenderer({
               <pre className="bg-opacity-70 p-2 rounded text-xs font-mono overflow-x-auto my-1 max-w-full">
                 <code>{children}</code>
               </pre>
-            )
-          },
+            ),
           blockquote: ({ children }) => (
             <blockquote className="border-l-2 border-opacity-50 pl-2 py-1 my-1 text-xs opacity-90">
               {children}

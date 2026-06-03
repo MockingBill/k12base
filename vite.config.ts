@@ -15,6 +15,9 @@ export default defineConfig({
       interval: 100,
     },
   },
+  watchOptions: {
+    ignored: ['**/node_modules/**', '**/dist/**', '**/.git/**'],
+  },
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),

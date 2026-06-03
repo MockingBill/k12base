@@ -14,7 +14,7 @@ interface ChatPanelProps {
   visible?: boolean
 }
 
-const API_BASE_URL = 'http://127.0.0.1:8000/api/chat'
+const API_BASE_URL = 'http://36.137.45.225:23303/api/chat'
 const FIXED_USER = 'yangxiaoling'
 const FIXED_GROUP_ID = 'BY4X'
 const NAMESPACE_ID = '80b576bf-eb41-44dd-ad5a-e3d8cfd3409d'
@@ -242,7 +242,7 @@ export default function ChatPanel({ visible = true }: ChatPanelProps) {
               ) : (
                 <MarkdownRenderer
                   content={message.content}
-                  className={'text-[#1F2937]'}
+                  className="text-[#1F2937]"
                 />
               )}
             </div>
